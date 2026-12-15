@@ -1,0 +1,14 @@
+LLMs are impressive, until you ask them about your company’s Q3 report from last week.
+That is where Retrieval-Augmented Generation (RAG) comes in. Instead of guessing from frozen training data, RAG gives the model an open book before it answers.
+Here is how the 5-step flow in the graphic works:
+1. User Query — A user asks a specific question, like "What were our Q3 sales figures?"
+2. Embedding & Retrieval — The question turns into a vector embedding, and semantic search pulls the closest matching chunks from your vector database (PDFs, docs, and internal knowledge bases).
+3. Context Augmentation — The original query and the retrieved chunks are combined into one augmented prompt.
+4. LLM Generation — The model reads that augmented prompt and builds an answer using only the provided context.
+5. Accurate, Grounded Response — You get a clear answer tied back to traceable sources like [Source: Q3 Report.pdf].
+Why teams rely on RAG in production:
+• Reduces hallucinations by anchoring answers in real documents.
+• Uses up-to-date data without retraining the base model every time a file changes.
+• Cites reliable sources so readers can verify every claim in seconds.
+What has been the trickiest part of building RAG pipelines for you—chunking strategy, retrieval quality, or citation accuracy?
+#RAG #GenerativeAI #LLM #AIEngineering #MachineLearning #VectorDatabase
